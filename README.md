@@ -1,4 +1,4 @@
-# 😊 Flask Sentiment Analysis
+# Flask Sentiment Analysis
 
 A Flask web application that analyzes user text and predicts whether the sentiment is Positive, Negative, or Neutral using TextBlob.
 
